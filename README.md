@@ -28,6 +28,12 @@ I'm a Computer Science student passionate about building software, exploring AI-
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
+### 🏆 Certifications & Badges
+
+### Cisco – Introduction to Cybersecurity
+<img width="102" height="102" alt="introduction-to-cybersecurity (3)" src="https://github.com/user-attachments/assets/31f44dd2-3038-4db8-8db3-40eb6d0a3019" />
+
+
 ### Currently Learning
 
 - Python and backend development
